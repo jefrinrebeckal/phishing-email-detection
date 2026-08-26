@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+# Large dataset files
+dataset/phishing_emails.csv
+dataset/original_dataset/
+# Backup files
+backup/
